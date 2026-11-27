@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tobin's 5 Star Supermarket | Millaa Millaa QLD</title>
+
+<style>
+
+:root{
+    --green:#174d32;
+    --green2:#236b43;
+    --cream:#f7f3e9;
+    --yellow:#f5c542;
+    --orange:#e58b2c;
+    --dark:#18231d;
+    --muted:#68736b;
+    --white:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    color:var(--dark);
+    background:#fff;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+.container{
+    width:90%;
+    max-width:1180px;
+    margin:auto;
+}
+
+
+/* ================= NAVIGATION ================= */
+
+.navbar{
+    position:absolute;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:20;
+    padding:20px 0;
+}
+
+.nav-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#fff;
+    font-size:21px;
+    font-weight:800;
+    letter-spacing:.5px;
+}
+
+.logo span{
+    color:var(--yellow);
+}
+
+.nav-links{
+    display:flex;
+    gap:28px;
+    color:#fff;
+    font-size:13px;
+    font-weight:600;
+}
+
+.nav-links a:hover{
+    color:var(--yellow);
+}
+
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:680px;
+    height:88vh;
+    display:flex;
+    align-items:center;
+    position:relative;
+    color:#fff;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10,37,24,.86),
+            rgba(10,37,24,.48),
+            rgba(10,37,24,.18)
+        ),
+        url("https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=2000&q=90")
+        center/cover;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero-tag{
+    display:inline-block;
+    background:var(--yellow);
+    color:#173622;
+    padding:8px 15px;
+    border-radius:30px;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:22px;
+}
+
+.hero h1{
+    font-size:clamp(48px,7vw,82px);
+    line-height:1;
+    font-weight:800;
+    margin-bottom:22px;
+}
+
+.hero h1 span{
+    color:var(--yellow);
+}
+
+.hero p{
+    max-width:580px;
+    font-size:18px;
+    color:#f1f1f1;
+    margin-bottom:32px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 25px;
+    background:var(--yellow);
+    color:#183522;
+    font-size:12px;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    border-radius:4px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+    background:#fff;
+}
+
+.btn-outline{
+    background:transparent;
+    color:#fff;
+    border:1px solid #fff;
+    margin-left:10px;
+}
+
+.btn-outline:hover{
+    background:#fff;
+    color:var(--green);
+}
+
+
+/* ================= TRUST BAR ================= */
+
+.trust{
+    background:var(--yellow);
+    padding:17px 0;
+}
+
+.trust-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    text-align:center;
+}
+
+.trust-item{
+    font-size:13px;
+    font-weight:700;
+    color:#203b29;
+}
+
+.trust-item span{
+    display:block;
+    font-size:11px;
+    font-weight:500;
+    margin-top:2px;
+}
+
+
+/* ================= INTRO ================= */
+
+.intro{
+    padding:95px 0;
+    background:#fff;
+}
+
+.intro-grid{
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    gap:70px;
+    align-items:center;
+}
+
+.intro-image{
+    height:500px;
+    overflow:hidden;
+    border-radius:8px;
+}
+
+.intro-image img{
+    height:100%;
+    object-fit:cover;
+}
+
+.eyebrow{
+    color:var(--green2);
+    font-size:11px;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:3px;
+}
+
+.intro h2{
+    font-size:46px;
+    line-height:1.1;
+    margin:15px 0 22px;
+}
+
+.intro p{
+    color:var(--muted);
+    margin-bottom:18px;
+}
+
+.check-list{
+    margin-top:28px;
+}
+
+.check{
+    display:flex;
+    gap:12px;
+    margin-bottom:13px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.check-icon{
+    color:var(--green2);
+    font-weight:900;
+}
+
+
+/* ================= CATEGORIES ================= */
+
+.categories{
+    padding:100px 0;
+    background:var(--cream);
+}
+
+.section-heading{
+    text-align:center;
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.section-heading h2{
+    font-size:44px;
+    margin:12px 0;
+}
+
+.section-heading p{
+    color:var(--muted);
+}
+
+.category-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.category{
+    position:relative;
+    height:300px;
+    overflow:hidden;
+    border-radius:7px;
+    color:#fff;
+}
+
+.category img{
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.category:hover img{
+    transform:scale(1.07);
+}
+
+.category-overlay{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:flex-end;
+    padding:25px;
+    background:linear-gradient(
+        transparent,
+        rgba(0,0,0,.75)
+    );
+}
+
+.category h3{
+    font-size:23px;
+}
+
+
+/* ================= LOCAL SHOP ================= */
+
+.local{
+    padding:100px 0;
+}
+
+.local-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.local-content h2{
+    font-size:45px;
+    line-height:1.1;
+    margin:15px 0 22px;
+}
+
+.local-content p{
+    color:var(--muted);
+    margin-bottom:18px;
+}
+
+.local-image{
+    height:520px;
+    border-radius:8px;
+    overflow:hidden;
+}
+
+.local-image img{
+    height:100%;
+    object-fit:cover;
+}
+
+
+/* ================= SHOPPING CARDS ================= */
+
+.shopping{
+    background:var(--green);
+    color:#fff;
+    padding:100px 0;
+}
+
+.shopping .section-heading h2{
+    color:#fff;
+}
+
+.shopping .section-heading p{
+    color:#cdd8d0;
+}
+
+.shopping-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.shop-card{
+    background:#fff;
+    color:var(--dark);
+    padding:35px;
+    border-radius:7px;
+}
+
+.shop-icon{
+    width:52px;
+    height:52px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--yellow);
+    border-radius:50%;
+    font-size:23px;
+    margin-bottom:20px;
+}
+
+.shop-card h3{
+    font-size:23px;
+    margin-bottom:10px;
+}
+
+.shop-card p{
+    color:#68736b;
+    font-size:14px;
+}
+
+
+/* ================= COMMUNITY ================= */
+
+.community{
+    padding:100px 0;
+    background:#fff;
+}
+
+.community-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.community-image{
+    height:480px;
+    background:
+        url("https://images.unsplash.com/photo-1579113800032-c38bd7635818?auto=format&fit=crop&w=1400&q=85")
+        center/cover;
+    border-radius:8px;
+}
+
+.community h2{
+    font-size:44px;
+    line-height:1.1;
+    margin:15px 0 22px;
+}
+
+.community p{
+    color:var(--muted);
+    margin-bottom:18px;
+}
+
+.quote{
+    border-left:4px solid var(--yellow);
+    padding-left:20px;
+    margin-top:30px;
+    font-size:17px;
+    font-weight:600;
+}
+
+
+/* ================= VISIT ================= */
+
+.visit{
+    background:var(--cream);
+    padding:100px 0;
+}
+
+.visit-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+.visit h2{
+    font-size:44px;
+    margin:12px 0 25px;
+}
+
+.contact-item{
+    margin-bottom:22px;
+}
+
+.contact-item strong{
+    display:block;
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--green2);
+    margin-bottom:4px;
+}
+
+.contact-item a:hover{
+    color:var(--green2);
+}
+
+.map{
+    min-height:420px;
+}
+
+.map iframe{
+    width:100%;
+    height:100%;
+    min-height:420px;
+    border:0;
+    border-radius:7px;
+}
+
+
+/* ================= FACEBOOK ================= */
+
+.social{
+    padding:65px 20px;
+    text-align:center;
+    background:#f1eee5;
+}
+
+.social h2{
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+.social p{
+    color:var(--muted);
+    margin-bottom:22px;
+}
+
+
+/* ================= TECHNIZEN ================= */
+
+.tech-promo{
+    padding:90px 20px;
+    text-align:center;
+    background:#111;
+    color:#fff;
+}
+
+.tech-tag{
+    color:#d5b27e;
+    font-size:11px;
+    letter-spacing:4px;
+    text-transform:uppercase;
+}
+
+.tech-promo h2{
+    font-size:43px;
+    margin:15px 0;
+}
+
+.tech-promo p{
+    color:#bbb;
+    max-width:720px;
+    margin:0 auto 20px;
+}
+
+.tech-price{
+    font-size:24px;
+    margin:25px 0;
+}
+
+.tech-price strong{
+    color:#d5b27e;
+}
+
+.tech-benefits{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:9px;
+    max-width:900px;
+    margin:25px auto 35px;
+}
+
+.tech-benefits span{
+    padding:9px 14px;
+    border:1px solid #3d3d3d;
+    color:#ddd;
+    font-size:12px;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#09110c;
+    color:#aab5ad;
+    padding:50px 0 20px;
+}
+
+.footer-main{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr;
+    gap:40px;
+    padding-bottom:40px;
+}
+
+.footer-logo{
+    color:#fff;
+    font-size:21px;
+    font-weight:800;
+}
+
+.footer-main p{
+    margin-top:13px;
+    max-width:360px;
+    font-size:13px;
+}
+
+.footer-title{
+    color:#fff;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+.footer-links a{
+    display:block;
+    margin-bottom:9px;
+    font-size:13px;
+}
+
+.footer-links a:hover{
+    color:var(--yellow);
+}
+
+.footer-bottom{
+    border-top:1px solid #253128;
+    padding-top:25px;
+    text-align:center;
+    font-size:12px;
+    color:#738078;
+}
+
+.footer-bottom a{
+    color:#d5b27e;
+}
+
+
+/* ================= POPUP ================= */
+
+.popup-overlay{
+    position:fixed;
+    inset:0;
+    z-index:9999;
+    background:rgba(0,0,0,.78);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.popup{
+    max-width:560px;
+    width:100%;
+    background:#fff;
+    padding:45px 35px;
+    text-align:center;
+    box-shadow:0 20px 70px rgba(0,0,0,.4);
+}
+
+.popup-brand{
+    color:#b08d5b;
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:3px;
+}
+
+.popup h2{
+    font-size:30px;
+    margin:12px 0 15px;
+}
+
+.popup p{
+    color:#666;
+    font-size:14px;
+    margin-bottom:10px;
+}
+
+.popup-btn{
+    display:inline-block;
+    margin-top:18px;
+    padding:13px 23px;
+    background:#174d32;
+    color:#fff;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.continue{
+    border:0;
+    background:none;
+    margin-top:17px;
+    text-decoration:underline;
+    cursor:pointer;
+    color:#555;
+}
+
+
+/* ================= WHATSAPP ================= */
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    background:#25d366;
+    color:#fff;
+    z-index:500;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:25px;
+    box-shadow:0 5px 20px rgba(0,0,0,.25);
+}
+
+
+/* ================= MOBILE ================= */
+
+@media(max-width:850px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .hero{
+        min-height:620px;
+    }
+
+    .hero h1{
+        font-size:54px;
+    }
+
+    .trust-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .intro-grid,
+    .local-grid,
+    .community-grid,
+    .visit-grid{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
+    .category-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .shopping-grid{
+        grid-template-columns:1fr;
+    }
+
+    .intro-image,
+    .local-image,
+    .community-image{
+        height:400px;
+    }
+
+    .footer-main{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:520px){
+
+    .container{
+        width:92%;
+    }
+
+    .hero h1{
+        font-size:45px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    .btn{
+        width:100%;
+        text-align:center;
+    }
+
+    .btn-outline{
+        margin-left:0;
+        margin-top:10px;
+    }
+
+    .trust-grid{
+        grid-template-columns:1fr 1fr;
+        gap:14px;
+    }
+
+    .category-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-heading h2,
+    .intro h2,
+    .local-content h2,
+    .community h2,
+    .visit h2{
+        font-size:36px;
+    }
+
+    .tech-promo h2{
+        font-size:32px;
+    }
+
+    .popup{
+        padding:35px 22px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- ================= TECHNIZEN POPUP ================= -->
+
+<div class="popup-overlay" id="techPopup">
+
+    <div class="popup">
+
+        <div class="popup-brand">
+            TECHNIZEN SOLUTIONS
+        </div>
+
+        <h2>Sample Website Concept</h2>
+
+        <p>
+            This website is a sample concept created by
+            <strong>Technizen Solutions</strong>.
+        </p>
+
+        <p>
+            All rights reserved to Technizen Solutions.
+        </p>
+
+        <p>
+            Want a professional website like this for your business?
+        </p>
+
+        <p>
+            Visit <strong>technizen.com.au</strong> or contact us on
+            <strong>+61 3 4236 1236</strong>.
+        </p>
+
+        <a
+            href="https://wa.me/61342361236"
+            target="_blank"
+            class="popup-btn">
+            CONTACT TECHNIZEN
+        </a>
+
+        <br>
+
+        <button
+            class="continue"
+            onclick="document.getElementById('techPopup').style.display='none'">
+            Continue to Website
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= NAVIGATION ================= -->
+
+<header class="navbar">
+
+    <div class="container nav-inner">
+
+        <div class="logo">
+            TOBIN'S <span>5 STAR</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#about">ABOUT</a>
+            <a href="#shop">SHOP</a>
+            <a href="#community">COMMUNITY</a>
+            <a href="#visit">VISIT US</a>
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                Your Local Supermarket
+            </div>
+
+            <h1>
+                Your Local<br>
+                <span>5 Star</span><br>
+                Shopping Stop.
+            </h1>
+
+            <p>
+                Everyday groceries, fresh food and the essentials
+                you need — conveniently located in the heart of
+                Millaa Millaa.
+            </p>
+
+            <a href="#shop" class="btn">
+                Explore Our Store
+            </a>
+
+            <a href="#visit" class="btn btn-outline">
+                Find Us
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TRUST BAR ================= -->
+
+<section class="trust">
+
+    <div class="container trust-grid">
+
+        <div class="trust-item">
+            🛒 Everyday Essentials
+            <span>For your weekly shop</span>
+        </div>
+
+        <div class="trust-item">
+            🥬 Fresh Choices
+            <span>Quality food & produce</span>
+        </div>
+
+        <div class="trust-item">
+            📍 Local & Convenient
+            <span>Millaa Millaa</span>
+        </div>
+
+        <div class="trust-item">
+            ⭐ Local Service
+            <span>Friendly community shopping</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="intro" id="about">
+
+    <div class="container intro-grid">
+
+        <div class="intro-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1400&q=85"
+                alt="Grocery supermarket">
+
+        </div>
+
+
+        <div>
+
+            <div class="eyebrow">
+                WELCOME TO TOBIN'S
+            </div>
+
+            <h2>
+                A local store for everyday life.
+            </h2>
+
+            <p>
+                Tobin's 5 Star Supermarket is your convenient local
+                grocery destination in Millaa Millaa, Queensland.
+            </p>
+
+            <p>
+                Whether you're picking up a few essentials, planning
+                the weekly shop or looking for something for dinner,
+                our store is here to make everyday shopping simple.
+            </p>
+
+            <div class="check-list">
+
+                <div class="check">
+                    <span class="check-icon">✓</span>
+                    Everyday grocery essentials
+                </div>
+
+                <div class="check">
+                    <span class="check-icon">✓</span>
+                    Convenient local shopping
+                </div>
+
+                <div class="check">
+                    <span class="check-icon">✓</span>
+                    A friendly local experience
+                </div>
+
+                <div class="check">
+                    <span class="check-icon">✓</span>
+                    Serving the Millaa Millaa community
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="categories" id="shop">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                SHOPPING MADE SIMPLE
+            </div>
+
+            <h2>
+                Something for Every Shop
+            </h2>
+
+            <p>
+                Stock up on the everyday essentials your household
+                needs, all in one convenient local store.
+            </p>
+
+        </div>
+
+
+        <div class="category-grid">
+
+            <div class="category">
+
+                <img
+                    src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85"
+                    alt="Fresh produce">
+
+                <div class="category-overlay">
+                    <h3>Fresh Produce</h3>
+                </div>
+
+            </div>
+
+
+            <div class="category">
+
+                <img
+                    src="https://images.unsplash.com/photo-1601598851547-4302969d7f09?auto=format&fit=crop&w=1000&q=85"
+                    alt="Bakery and grocery">
+
+                <div class="category-overlay">
+                    <h3>Pantry Essentials</h3>
+                </div>
+
+            </div>
+
+
+            <div class="category">
+
+                <img
+                    src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=1000&q=85"
+                    alt="Food products">
+
+                <div class="category-overlay">
+                    <h3>Snacks & Treats</h3>
+                </div>
+
+            </div>
+
+
+            <div class="category">
+
+                <img
+                    src="https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&w=1000&q=85"
+                    alt="Grocery shopping">
+
+                <div class="category-overlay">
+                    <h3>Household Needs</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= LOCAL STORE ================= -->
+
+<section class="local">
+
+    <div class="container local-grid">
+
+        <div class="local-content">
+
+            <div class="eyebrow">
+                SHOP LOCAL
+            </div>
+
+            <h2>
+                Your neighbourhood supermarket.
+            </h2>
+
+            <p>
+                Shopping locally helps keep essential services
+                close to home and supports the community around us.
+            </p>
+
+            <p>
+                Tobin's 5 Star Supermarket brings everyday grocery
+                shopping convenience right to the heart of
+                Millaa Millaa.
+            </p>
+
+            <p>
+                Pop in for your weekly shop, grab a few last-minute
+                essentials or simply stop by while you're in town.
+            </p>
+
+            <a href="#visit" class="btn">
+                Plan Your Visit
+            </a>
+
+        </div>
+
+
+        <div class="local-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=1400&q=85"
+                alt="Supermarket aisle">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SHOPPING FEATURES ================= -->
+
+<section class="shopping">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow" style="color:#f5c542;">
+                WHY SHOP LOCAL
+            </div>
+
+            <h2>
+                Everyday Shopping, Made Easier
+            </h2>
+
+            <p>
+                Everything you need for a convenient local shopping
+                experience.
+            </p>
+
+        </div>
+
+
+        <div class="shopping-grid">
+
+
+            <div class="shop-card">
+
+                <div class="shop-icon">🛒</div>
+
+                <h3>Weekly Essentials</h3>
+
+                <p>
+                    Make your regular grocery run simple with
+                    everyday food and household essentials.
+                </p>
+
+            </div>
+
+
+            <div class="shop-card">
+
+                <div class="shop-icon">🥦</div>
+
+                <h3>Fresh Choices</h3>
+
+                <p>
+                    Find fresh food options for breakfasts,
+                    lunches, dinners and everything in between.
+                </p>
+
+            </div>
+
+
+            <div class="shop-card">
+
+                <div class="shop-icon">📍</div>
+
+                <h3>Convenient Location</h3>
+
+                <p>
+                    Located on Main Street in Millaa Millaa,
+                    making your local shopping trip easy.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COMMUNITY ================= -->
+
+<section class="community" id="community">
+
+    <div class="container community-grid">
+
+        <div class="community-image"></div>
+
+
+        <div>
+
+            <div class="eyebrow">
+                PART OF THE COMMUNITY
+            </div>
+
+            <h2>
+                More than a place to buy groceries.
+            </h2>
+
+            <p>
+                A local supermarket is part of the rhythm of
+                everyday community life — morning essentials,
+                quick dinner runs, weekend shopping and those
+                unexpected things you suddenly need.
+            </p>
+
+            <p>
+                Tobin's 5 Star Supermarket is conveniently positioned
+                to help make those everyday moments a little easier.
+            </p>
+
+            <div class="quote">
+                “Local shopping. Everyday essentials. Right here
+                in Millaa Millaa.”
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= VISIT ================= -->
+
+<section class="visit" id="visit">
+
+    <div class="container visit-grid">
+
+        <div>
+
+            <div class="eyebrow">
+                COME & SEE US
+            </div>
+
+            <h2>
+                Visit Tobin's 5 Star Supermarket
+            </h2>
+
+            <p style="color:#68736b;margin-bottom:30px;">
+                Conveniently located on Main Street in
+                Millaa Millaa, Queensland.
+            </p>
+
+
+            <div class="contact-item">
+
+                <strong>Address</strong>
+
+                9/11 Main St,<br>
+                Millaa Millaa QLD 4886,<br>
+                Australia
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <strong>Phone</strong>
+
+                <a href="tel:+61740972250">
+                    +61 7 4097 2250
+                </a>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <strong>Facebook</strong>
+
+                <a
+                    href="https://www.facebook.com/Tobins5star/"
+                    target="_blank">
+                    Follow Tobin's 5 Star Supermarket
+                </a>
+
+            </div>
+
+
+            <br>
+
+            <a
+                href="https://www.google.com/maps/place/Tobin's+5+Star+Supermarket/@-17.5134274,145.612277,16z/data=!4m14!1m7!3m6!1s0x6978ad5a8f4897bb:0x5d7dbd76f1e017e5!2sPostle+Photography!8m2!3d-17.5867208!4d145.5833788!16s%2Fg%2F11flbvvjlq!3m5!1s0x6978af6d7c28fe93:0x85b808237e6e27af!8m2!3d-17.5119571!4d145.6132166!16s%2Fg%2F11d_tpfwyr?authuser=0&entry=ttu"
+                target="_blank"
+                class="btn">
+                Open in Google Maps
+            </a>
+
+        </div>
+
+
+        <div class="map">
+
+            <iframe
+                src="https://www.google.com/maps?q=Tobin's%205%20Star%20Supermarket,%209%2F11%20Main%20St,%20Millaa%20Millaa%20QLD%204886&output=embed"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FACEBOOK ================= -->
+
+<section class="social">
+
+    <h2>Stay Connected</h2>
+
+    <p>
+        Follow Tobin's 5 Star Supermarket on Facebook
+        for local updates and store news.
+    </p>
+
+    <a
+        href="https://www.facebook.com/Tobins5star/"
+        target="_blank"
+        class="btn">
+        Visit Facebook Page
+    </a>
+
+</section>
+
+
+<!-- ================= TECHNIZEN PROMOTION ================= -->
+
+<section class="tech-promo">
+
+    <div class="container">
+
+        <div class="tech-tag">
+            TECHNIZEN SOLUTIONS
+        </div>
+
+        <h2>
+            LOVE THIS WEBSITE?
+        </h2>
+
+        <p>
+            We Can Build A Similar Or Even Better Website For You.
+        </p>
+
+        <p>
+            Give your business a professional online presence
+            that works 24×7 and helps customers find,
+            contact and trust your business.
+        </p>
+
+
+        <div class="tech-price">
+
+            Single page site starting
+            <strong>A$299 for first year</strong>
+
+        </div>
+
+        <p>
+            Renewal <strong>60% OFF</strong>
+        </p>
+
+
+        <div class="tech-benefits">
+
+            <span>Own Domain</span>
+            <span>Brand Protection</span>
+            <span>Business Awareness</span>
+            <span>24×7 Availability</span>
+            <span>Booking & Enquiry Management</span>
+            <span>Organic Visibility</span>
+            <span>Professional Credibility</span>
+            <span>Mobile Friendly</span>
+            <span>More Enquiries</span>
+
+        </div>
+
+
+        <a
+            href="https://wa.me/61342361236"
+            target="_blank"
+            class="btn">
+            BUILD MY WEBSITE
+        </a>
+
+        <br><br>
+
+        <a
+            href="https://technizen.com.au/promo"
+            target="_blank"
+            style="color:#d5b27e;font-size:13px;">
+            View Website Offer →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-main">
+
+
+            <div>
+
+                <div class="footer-logo">
+                    TOBIN'S 5 STAR SUPERMARKET
+                </div>
+
+                <p>
+                    Your local supermarket in Millaa Millaa,
+                    Queensland, helping make everyday shopping
+                    simple and convenient.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <div class="footer-title">
+                    Explore
+                </div>
+
+                <div class="footer-links">
+
+                    <a href="#about">About</a>
+                    <a href="#shop">Shop</a>
+                    <a href="#community">Community</a>
+                    <a href="#visit">Visit Us</a>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <div class="footer-title">
+                    Contact
+                </div>
+
+                <div class="footer-links">
+
+                    <a href="tel:+61740972250">
+                        +61 7 4097 2250
+                    </a>
+
+                    <a
+                        href="https://www.facebook.com/Tobins5star/"
+                        target="_blank">
+                        Facebook
+                    </a>
+
+                    <a href="#visit">
+                        9/11 Main St, Millaa Millaa
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom" id="r5i6yl">
+
+            This sample website was developed by
+            <a href="https://technizen.in/">Technizen Solutions</a>.
+
+            <br><br>
+
+            Want a website like this for your business?
+            Contact Technizen Solutions.
+
+            <br><br>
+
+            © 2026 Technizen Solutions · Sample Website Concept
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= TECHNIZEN WHATSAPP ================= -->
+
+<a
+    href="https://wa.me/61342361236"
+    target="_blank"
+    class="whatsapp"
+    aria-label="Contact Technizen Solutions on WhatsApp">
+    ☎
+</a>
+
+
+</body>
+</html>
